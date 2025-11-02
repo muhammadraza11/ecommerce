@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raza Watch Store</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+
+        }
+        .body {
+            background-size: cover;
+            background-position: 0%;
+            background-repeat: no-repeat;
+            height: 100vh;
+            background-image: url(https://images.unsplash.com/photo-1526743655626-e3d757b13d61?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8d2F0Y2glMjBzaG9wfGVufDB8fDB8fHww&fm=jpg&q=60&w=3000);
+            
+        }
+    /* Navbar */
+        .nav {
+            background-color: rgba(255, 255, 255, 0.8);
+            width: 100vw;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            position: absolute;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            h2{
+                padding: 20px;
+            }
+            ul {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            cursor: pointer;
+            li :hover {
+                color: #007BFF;
+                transition: all 0.3s ease-in-out;
+
+                }
+            }
+            .button {
+                padding: 15px 30px;
+                margin: 5px 5px;
+                border: none;
+                border-radius: 4px;
+                background-color: #007BFF;
+                color: white;
+                cursor: pointer;
+                font-size: 16px;
+            }
+            .button:hover {
+                background-color: #070b10;
+                transition: all 0.5s ease-in-out;
+
+            }
+            }
+        /* -------------------------------------------- */
+    /* Description Styling */
+        .description {
+            font-family: 'Arial', sans-serif;
+            font-size: 20px;
+            line-height: 1.6;
+            max-width: 800px;
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 30px;
+            border-radius: 8px;
+        }
+        .start-shopping-button{
+            border: none;
+            border-radius: 4px;
+            color: white;
+            cursor: pointer;
+            font-size: 18px;
+            padding: 15px; 
+            background-color: #007BFF;
+        }
+        .start-shopping-button:hover {
+                background-color: #070b10;
+                transition: all 0.5s ease-in-out;
+
+            }
+            /* -------------------------------------------- */
+    
+    </style>
+</head>
+<body>
+    <div class="body">
+<!-- Navbar Section-->
+    <section class="nav">
+    <!-- Logo  -->
+        <div class="logo">
+            <h2>Raza Watch Store</h2>
+        </div>
+    <!-- Nave items   -->
+        <div class="list">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About Us</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </div>
+    <!-- Login/SignUp buttons -->
+        <div class="logs">
+            <button class="button">Login</button>
+            <button class="button">Sign Up</button>
+        </div>
+
+    </section><br>
+    
+    <!-- -------------------------------------------------------------------------------------------------- -->
+<!-- Description Section -->
+    <center>
+    <section class="description" style="color: white; text-align: left; margin: 120px 0px 0px 100px; ">
+        <center>
+        <h1>Welcome to Raza Watch Store</h1><br>
+        <p>Your one-stop shop for the latest and greatest in watch technology.</p> <br>
+        <p>Whether you are looking for a timeless classic, a durable sports watch, or a modern smartwatch, <strong>Raza Watch Store </strong> has something for everyone. We partner with trusted brands and ensure that every product meets the highest standards of quality, design, and functionality. Our goal is to provide you with watches that not only enhance your look but also complement your lifestyle.</p> <br>
+        <p>At Raza Watch Store, customer satisfaction is our top priority. Our friendly support team and secure shopping experience make it easy to find the perfect watch, with confidence and convenience. Explore our store today and discover why we are the go-to destination for watch enthusiasts everywhere.</p> <br>
+
+        <button class="start-shopping-button" >Start Shopping Now</button>
+        </center>
+    </section>
+    </center> <br>
+    </div>
+    <!-- -------------------------------------------------------------------------------------------------- -->
+<!-- Products Lists -->
+    <section>
+
+        <ul style="font-size: large;">
+            <h2>&nbsp;Technology-Based Watches</h2>
+            <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Smartwatches</li>
+            <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Hybrid Watches</li>
+            <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Digital Watches</li>
+            <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Digital Watches</li>
+            <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fitness Watches / Sports Watches</li>
+        </ul> <br><br>
+
+        <ol>
+            <h2>&nbsp;Classic Watches</h2>
+            <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Analog Watches</li>
+            <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Automatic Watches</li>
+            <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Dress Watches</li>
+            <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Luxury Watches</li>
+            <li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Field Watches</li>
+        </ol> <br><br>
+    </section>
+
+</body>
+</html>
