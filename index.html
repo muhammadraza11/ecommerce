@@ -1,93 +1,65 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Raza Watch Store</title>
-    <meta name="description" content="A wide variety of watches for every style.">
-    <meta name="keywords" content="watches, luxury watches, smartwatches">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body bgcolor="#F5F5F5" text="#333333" link="#007BFF" background="https://via.placeholder.com/1200x800" topmargin="50" leftmargin="50" marginwidth="50" marginheight="50">
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Raza Watches</h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="#" class="btn btn-login">Login</a>
+                <a href="#" class="btn btn-signup">Sign Up</a>
+            </div>
+        </div>
+    </header>
 
-    <center>
-        <h1><font face="Arial" size="7" color="blue">Raza Watch Store</font></h1>
-        <p><b>Student ID:</b> 12345</p>
-    </center>
+    <main>
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h2>Welcome To Our Watch Store</h2>
+                <p>Discover the perfect timepiece to complement your style. Quality, elegance, and precision in every watch.</p>
+                <a href="#" class="btn btn-primary">Start Shopping Now</a>
+            </div>
+        </section>
 
-    <hr width="75%" size="4" align="center" noshade>
+        <section class="features">
+            <div class="container">
+                <div class="feature-item">
+                    <img src="quality.jpg" alt="Quality Craftsmanship">
+                    <h3>Quality Craftsmanship</h3>
+                    <p>Our watches are crafted with the finest materials and assembled by master watchmakers.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="brands.jpg" alt="Exclusive Brands">
+                    <h3>Exclusive Brands</h3>
+                    <p>We carry a curated selection of exclusive brands you won't find anywhere else.</p>
+                </div>
+                <div class="feature-item">
+                    <img src="service.jpg" alt="Exceptional Service">
+                    <h3>Exceptional Service</h3>
+                    <p>Our knowledgeable staff is here to help you find the perfect watch and provide lifetime support.</p>
+                </div>
+            </div>
+        </section>
+    </main>
 
-    <p align="center">
-        <a href="#products">View Products</a> |
-        <a href="#feedback">Leave Feedback</a> |
-        <a href="#about">About Us</a> |
-        <a href="http://www.google.com" target="_blank">External Link</a> |
-        <a href="mailto:student12345@example.com">Contact Us</a>
-    </p>
-
-    <a name="about"></a>
-    <h2><font face="Verdana" size="5" color="green">About Our Store</font></h2>
-    <p align="left"><i>Your one-stop shop for the latest and greatest in watch technology.</i> Whether you are looking for a <u>timeless classic</u>, a durable sports watch, or a modern smartwatch, <b>Raza Watch Store</b> has something for everyone. We partner with trusted brands and ensure that every product meets the highest standards of quality, design, and functionality. <big>Our goal is to provide you with watches</big> that not only enhance your look but also complement your lifestyle. <small>Student ID: 12345</small></p>
-
-    <p align="right">At Raza Watch Store, customer satisfaction is our top priority. Our friendly support team and secure shopping experience make it easy to find the perfect watch, with confidence and convenience. Explore our store today and discover why we are the go-to destination for watch enthusiasts everywhere.</p>
-    <br>
-
-    <center>
-        <img src="https://via.placeholder.com/300x200" alt="Watch 1">
-        <img src="https://via.placeholder.com/300x200" alt="Watch 2">
-    </center>
-    <p align="center"><b>Student Name:</b> John Doe</p>
-
-    <h2><font face="Courier New" size="5" color="#FF0000">Product Categories</font></h2>
-    <ul>
-        <li>Smartwatches</li>
-        <li>Hybrid Watches</li>
-        <li>Digital Watches</li>
-        <li>Fitness Watches</li>
-    </ul>
-
-    <ol>
-        <li>Analog Watches</li>
-        <li>Automatic Watches</li>
-        <li>Dress Watches</li>
-        <li>Luxury Watches</li>
-    </ol>
-    <p><b>Student ID:</b> 12345</p>
-
-
-    <a name="products"></a>
-    <h2><font size="6" color="purple">Product Details</font></h2>
-    <table border="5" width="80%" height="300" cellpadding="10" cellspacing="5" bgcolor="#FFFFFF">
-        <caption>Our Featured Watches</caption>
-        <tr bgcolor="#DDDDDD">
-            <th>Brand</th>
-            <th>Model</th>
-            <th>Price</th>
-        </tr>
-        <tr>
-            <td align="center" valign="top"><b>Brand A</b></td>
-            <td align="center" valign="middle">Smartwatch 2.0</td>
-            <td align="center" valign="bottom" rowspan="2" bgcolor="#EEEEEE">$299.99</td>
-        </tr>
-        <tr>
-            <td align="center" valign="top" colspan="2">The latest in wearable technology.</td>
-        </tr>
-        <tr>
-            <td align="center" valign="top"><b>Brand B</b></td>
-            <td align="center" valign="middle">Classic Chronograph</td>
-            <td align="center" valign="bottom" background="https://via.placeholder.com/150x50"">$199.99</td>
-        </tr>
-    </table>
-    <p><b>Student Name:</b> John Doe</p>
-
-    <a name="feedback"></a>
-    <h2><font size="5" color="teal">Customer Feedback</font></h2>
-    <form action="submit_feedback.php" method="post">
-        <label for="name">Name:</label><br>
-        <input type="text" id="name" name="name"><br><br>
-        <label for="feedback">Feedback:</label><br>
-        <textarea id="feedback" name="feedback" rows="5" cols="40"></textarea><br><br>
-        <input type="submit" value="Submit Feedback">
-        <input type="reset" value="Clear Form">
-    </form>
-    <p><b>Student ID:</b> 12345, <b>Student Name:</b> John Doe</p>
-
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Raza Watch Store. All Rights Reserved. Student ID: 12345</p>
+        </div>
+    </footer>
 </body>
 </html>
